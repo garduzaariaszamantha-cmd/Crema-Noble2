@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nosotros | Crema Noble</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-regular-rounded/css/uicons-regular-rounded.css">
+    <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-solid-straight/css/uicons-solid-straight.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="estilos_maquetacion.css">
+    <link rel="icon" type="image/jpg" href="img/CremaNoble.jpg">
+
+    <style>
+        .about-hero {
+            width: 100%;
+            height: 520px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.45)), 
+                        url('banner/2.jpeg') center/cover no-repeat;
+            color: white;
+            position: relative;
+            margin-bottom: 70px;
+        }
+
+        .about-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to bottom, rgba(255,64,129,0.2), rgba(194,24,91,0.4));
+        }
+
+        .about-hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 850px;
+            padding: 0 20px;
+        }
+
+        .about-hero h1 {
+            font-size: 3.8rem;
+            margin-bottom: 15px;
+            text-shadow: 0 4px 15px rgba(0,0,0,0.6);
+            color: white;
+        }
+
+        .about-hero p {
+            font-size: 1.35rem;
+            max-width: 700px;
+            margin: 0 auto;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+        }
+
+        .about-section {
+            padding: 60px 20px;
+            max-width: 1100px;
+            margin: 0 auto;
+            line-height: 1.85;
+        }
+
+        .about-section h2 {
+            color: #FF4081;
+            margin-bottom: 30px;
+            font-size: 2.4rem;
+            text-align: center;
+        }
+
+        .about-section p {
+            font-size: 1.15rem;
+            color: #333;
+            margin-bottom: 28px;
+        }
+
+        .highlight {
+            background: linear-gradient(135deg, #fff0f5, #ffe4f0);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 8px 25px rgba(255, 64, 129, 0.12);
+            margin: 50px 0;
+            border-left: 6px solid #FF4081;
+        }
+
+        .values {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+            margin: 50px 0;
+        }
+
+        .value-card {
+            background: white;
+            padding: 25px;
+            border-radius: 16px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+            transition: 0.3s;
+        }
+
+        .value-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .value-card i {
+            font-size: 2.8rem;
+            color: #FF4081;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="img/CremaNoble.jpg" alt="Crema Noble">
+                </a>
+            </div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html"><i class="fi fi-rr-home"></i> Inicio</a></li>
+                    <li><a href="nosotros.html"><i class="fi fi-rr-info"></i> Nosotros</a></li>
+                    <li class="dropdown">
+                        <a href="#"><i class="fi fi-rr-ice-cream"></i> Productos ▾</a>
+                        <ul class="dropdown-content">
+                            <li><a href="artesanal.html">Helados Artesanales</a></li>
+                            <li><a href="sundaeycopas.html">Sundae y Copas</a></li>
+                            <li><a href="milkshakes.html">Milkshakes Premium</a></li>
+                            <li><a href="postres.html">Postres Helados</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="promociones.html"><i class="fi fi-rr-tags"></i> Promociones</a></li>
+                    <li><a href="https://api.whatsapp.com/send/?phone=529331644168&text=Hola%20Crema%20Noble%2C%20me%20gustar%C3%ADa%20saber%20m%C3%A1s%20sobre%20sus%20productos%20y%20promociones.&type=phone_number&app_absent=0"><i class="fi fi-rr-phone-call"></i> Contacto</a></li>
+                    <li><a href="login.html" class="btn-login"><i class="fi fi-rr-user"></i> Login</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Diferente -->
+    <div class="about-hero">
+        <div class="about-hero-content">
+            <h1>Crema Noble</h1>
+            <p>Helados artesanales hechos con pasión y los mejores ingredientes</p>
+        </div>
+    </div>
+
+    <div class="about-section">
+        <h2>Bienvenidos a Crema Noble</h2>
+        
+        <p>
+            Fundada en <strong>2025</strong>, Crema Noble nació del sueño de crear helados artesanales de la más alta calidad en Paraíso, Tabasco.
+            Queríamos ofrecer sabores auténticos, cremosos y llenos de carácter, usando ingredientes frescos y técnicas tradicionales.
+        </p>
+        
+        <div class="highlight">
+            <p>
+                Cada helado que producimos es elaborado con dedicación diaria. Utilizamos leche fresca, frutas de temporada, 
+                chocolate premium y esencias naturales. No usamos polvos ni saborizantes artificiales. 
+                <strong>Lo que servimos es pura crema noble.</strong>
+            </p>
+        </div>
+
+        <p>
+            Nuestra misión es traer momentos de felicidad a través del sabor. Ya sea un helado clásico de vainilla, un innovador sabor 
+            de temporada o un sundae espectacular, cada producto está pensado para hacerte sonreír.
+        </p>
+
+        <h2 style="margin-top: 60px;">Nuestros Valores</h2>
+        <div class="values">
+            <div class="value-card">
+                <i class="fas fa-leaf"></i>
+                <h3>Ingredientes Naturales</h3>
+                <p>Frutas frescas, leche de calidad y productos locales siempre que es posible.</p>
+            </div>
+            <div class="value-card">
+                <i class="fas fa-heart"></i>
+                <h3>Hecho con Amor</h3>
+                <p>Cada lote es preparado con cariño y atención al detalle.</p>
+            </div>
+            <div class="value-card">
+                <i class="fas fa-award"></i>
+                <h3>Calidad Premium</h3>
+                <p>El mejor sabor y la textura más cremosa de la región.</p>
+            </div>
+            <div class="value-card">
+                <i class="fas fa-users"></i>
+                <h3>Cercanía Familiar</h3>
+                <p>Tratamos a cada cliente como parte de nuestra familia.</p>
+            </div>
+        </div>
+
+        <p style="text-align: center; margin-top: 50px; font-size: 1.25rem;">
+            Gracias por elegir Crema Noble.<br>
+            <strong>¡Te esperamos para compartir un helado juntos!</strong>
+        </p>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Contacto</h4>
+                    <p>📍 Benito Juárez 216, La Candelaria, 86605 Paraíso, Tab.</p>
+                    <p>📞 +52 933 164 4168</p>
+                    <p>✉️ hola@cremanoble.com</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Ubicación</h4>
+                    <p>Paraíso, Tabasco</p>
+                    <div class="mapa">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3785.9421249819943!2d-93.21719478960398!3d18.3954849826017!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85ee8cd43c8d1bd9%3A0x80d4d2b77e16ad9!2sParque%20Venustiano%20Carranza!5e0!3m2!1ses!2smx!4v1780026919325!5m2!1ses!2smx" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Redes Sociales</h4>
+                    <div class="redes-sociales">
+                        <a href="https://www.instagram.com/cremanoble?utm_source=qr"><i class="fab fa-instagram"></i> Instagram</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 Crema Noble. Todos los derechos reservados.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
